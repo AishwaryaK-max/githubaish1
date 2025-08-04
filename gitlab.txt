@@ -1,1 +1,2 @@
 I am now making changes in gitlab.txt in master branch
+I observe changes made in branch reflect only in that branch
